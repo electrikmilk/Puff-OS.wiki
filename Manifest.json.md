@@ -1,0 +1,7 @@
+| Property 	| Type 	| Description 	|
+|---	|---	|---	|
+| name 	| String 	| The preferred name of your application, this can differ from the name of your app directory and will be used as the default window title. 	|
+| version 	| String 	| The version number of your application (e.g. 1.0.0) 	|
+| about 	| String 	| The description of your application. This is used in the built-in about view for your application. 	|
+| import 	| Array 	| This is used to import APIs into your application. 	|
+| applet 	| Array 	| This is used to describe how your applet should look and behave. 	|
