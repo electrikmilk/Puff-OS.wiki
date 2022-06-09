@@ -28,7 +28,7 @@ The `app` variable provides access to the process created for your app by the sy
 `"menu"` must be included in the value of the `"import"` property in your apps [`manifest.json`](https://github.com/electrikmilk/Puff-OS/wiki/Apps:-manifest.json) file.
 Create a new Menu instance using `new Menu()` and assign it to a variable. Assign it a label and an index among your other menus. For example:
 ```javascript
-let myMenu = new Menu(string: label, int: index);
+let myMenu = new Menu('Example', 3);
 ```
 
 There are default menus added to your application by default: File, Edit, Window, and Help. Add to these existing menus using the convention _name_**Menu**. These menus are already defined and your application is given access to them. For example:
