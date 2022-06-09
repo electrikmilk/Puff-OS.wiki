@@ -1,6 +1,6 @@
 This is where the magic happens. Access the APIs available to your app: Window and App. Plus optional APIs: Menu and Applet.
 
-The `app` variable provides access to the [Process](https://github.com/electrikmilk/Puff-OS/wiki/Process-class) created for your app by the system.
+The `app` variable provides access to the [Process](https://github.com/electrikmilk/Puff-OS/wiki/Process-class) created for your app by the system. Attributes only available to your app are `name` and `path`.
 
 ## `Window` object
 * `show()`
