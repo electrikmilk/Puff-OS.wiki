@@ -5,3 +5,4 @@
 | about 	| String 	| The description of your application. This is used in the built-in about view for your application. 	|
 | import 	| Array 	| This is used to import APIs into your application. 	|
 | applet 	| Array 	| This is used to describe how your applet should look and behave. 	|
+| include 	| Array 	| Alternative JS or CSS files in your application folder to embed in your application. 	|
