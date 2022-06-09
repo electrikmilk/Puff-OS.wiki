@@ -20,12 +20,12 @@ The `app` variable provides access to the process created for your app by the sy
 * `onReady(callback)` - Set a callback function to call when your app has fully loaded.
 
 ## `Applet` object
-`"applet"` must be included in the value of the `"import"` property your apps [`manifest.json`](https://github.com/electrikmilk/Puff-OS/wiki/Apps:-manifest.json) file.
+`"applet"` must be included in the value of the `"import"` property in your apps [`manifest.json`](https://github.com/electrikmilk/Puff-OS/wiki/Apps:-manifest.json) file.
 * `reload()` - Reload your applet.
 * `kill()` - Remove your applet from the menubar.
 
 ## `Menu` class
-`"menu"` must be included in the value of the `"import"` property your apps [`manifest.json`](https://github.com/electrikmilk/Puff-OS/wiki/Apps:-manifest.json) file.
+`"menu"` must be included in the value of the `"import"` property in your apps [`manifest.json`](https://github.com/electrikmilk/Puff-OS/wiki/Apps:-manifest.json) file.
 Create a new Menu instance using `new Menu()` and assign it to a variable. For example:
 ```javascript
 let myMenu = new Menu();
