@@ -16,7 +16,7 @@ Create the following files in your app directory.
 
 To help the system understand how your app should behave, create a [`manifest.json`](https://github.com/electrikmilk/Puff-OS/wiki/Apps:-manifest.json) file. This file must always contain **valid** JSON.
 
-### Icons
+### Icon
 Create an `/icon/` directory in your application directory. Create a 512x512px icon for your application and name it `512.png`, then create smaller versions of that icon, all with a similar naming convention:
 * `16.png` - `16x16px`
 * `32.png` - `32x32px`
