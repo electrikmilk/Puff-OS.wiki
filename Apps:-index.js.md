@@ -1,4 +1,4 @@
-This is where the magic happens. Access app APIs here like Window, Menu, App, and Import.
+This is where the magic happens. Access app APIs here like Window, Menu, App.
 
 `Window` object
 * `show()`
