@@ -7,7 +7,7 @@ The `app` variable provides access to the process created for your app by the sy
 * `hide()`
 * `close()`
 * `minimize()`
-* `title(string: title)` - Set window title. Format: "App – `{title}`"
+* `title(string: title)` - Set window title. This will be shown as: "App – `{title}`"
 * `get(string: key)` - Access parameters passed to your app. Not available until your app is ready. Use `App.onReady` below to access this method properly.
    * `Window.dialog`
       * `hide()`
