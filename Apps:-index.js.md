@@ -1,12 +1,14 @@
-This is where the magic happens. Access app APIs here like Window, Menu, App.
+This is where the magic happens. Access the APIs available to your app: Window and App. Plus optional APIs: Menu and Applet.
 
-`Window` object
+The `app` variable provides access to the process created for your app by the system.
+
+## `Window` object
 * `show()`
 * `hide()`
 * `close()`
 * `minimize()`
 * `title(string: title)` - Set window title. Format: "App – `{title}`"
-* `get(string: key)` - Access parameters passed to your app. Not available until app is ready. Use App.onReady to access this method properly.
+* `get(string: key)` - Access parameters passed to your app. Not available until your app is ready. Use `App.onReady` below to access this method properly.
    * `Window.dialog`
       * `hide()`
       * `status(string: title, string: message)`
@@ -14,5 +16,39 @@ This is where the magic happens. Access app APIs here like Window, Menu, App.
       * `ask(string: title, string: message, callback)`
       * `input(string: title, string: message, callback(input) )`
 
-`App` object
+## `App` object
 * `onReady(callback)` - Set a callback function to call when your app has fully loaded.
+
+## `Applet` object
+`"applet"` must be included in the value of the `"import"` property your apps [`manifest.json`](https://github.com/electrikmilk/Puff-OS/wiki/Apps:-manifest.json) file.
+* `reload()` - Reload your applet.
+* `kill()` - Remove your applet from the menubar.
+
+## `Menu` class
+`"menu"` must be included in the value of the `"import"` property your apps [`manifest.json`](https://github.com/electrikmilk/Puff-OS/wiki/Apps:-manifest.json) file.
+Create a new Menu instance using `new Menu()` and assign it to a variable. For example:
+```javascript
+let myMenu = new Menu();
+```
+
+There are default menus added to your application by default: File, Edit, Window, and Help. Add to these existing menus using the convention _name_**Menu**. These menus are already defined and your application is given access to them. For example:
+```javascript
+fileMenu.add('Custom File Menu Item', function () {
+    // do something!
+});
+```
+
+Add a divider using the `divider()` method. For example:
+```javascript
+myMenu.add('My Menu Item', function () {
+    // do something!
+});
+myMenu.divider();
+myMenu.add('My Menu Item: Electric Boogaloo', function () {
+    // do something!
+});
+```
+
+If you would like to clear a menu of all of its items, for instance, if you wanted to add your own custom items to a default menu, use the `clear()` method.
+
+Finally, remove a menu entirely using the `remove()` method.
