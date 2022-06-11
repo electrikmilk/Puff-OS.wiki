@@ -7,4 +7,4 @@
 | applet 	| Array 	| This is used to describe how your applet should look and behave. 	|
 | include 	| Array 	| Alternative JS or CSS files in your application folder to embed in your application. 	|
 | index 	| String 	| Set your apps index filename. HTML and PHP files only. 	|
-| inline 	| Boolean 	| Whether or not to print out the contents of your index file or embed it. This property is in beta and will only benefit certain types o 	|
+| inline 	| Boolean 	| Whether or not to print out the contents of your index file or embed it. This property is in beta and will only benefit certain types of apps 	|
