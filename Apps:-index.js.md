@@ -20,7 +20,11 @@ The `app` variable provides access to the [Process](https://github.com/electrikm
 * `onReady(callback)` - Set a callback function to call when your app has fully loaded.
 
 ## `Applet` object
+
 `"applet"` must be included in the value of the `"import"` property in your apps [`manifest.json`](https://github.com/electrikmilk/Puff-OS/wiki/Apps:-manifest.json) file.
+
+The `applet` variable provides access to the [Process](https://github.com/electrikmilk/Puff-OS/wiki/Process-class) created for your applet by the system.
+
 * `reload()` - Reload your applet.
 * `kill()` - Remove your applet from the menubar.
 
