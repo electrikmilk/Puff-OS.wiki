@@ -22,3 +22,7 @@ Create an `/icon/` directory in your application directory. Create a 512x512px i
 * `32.png` - `32x32px`
 * `64.png` - `64x64px`
 * `128.png` - `128x128px`
+
+### Applet
+
+You can create an [applet](https://github.com/electrikmilk/Puff-OS/wiki/Apps:-Applet) that will launch and stay running until you kill it or the user does using the Process Manager or Terminal. You can also create an applet only app by setting your app as a service by setting a `"service"` property in your [`manifest.json`](https://github.com/electrikmilk/Puff-OS/wiki/Apps:-manifest.json) to `true`.
