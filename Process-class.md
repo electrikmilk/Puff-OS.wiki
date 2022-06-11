@@ -2,9 +2,9 @@ Processes are instances of the Process class definition that are used to assign 
 
 ```javascript
 class Process {
-    constructor(name, type, interval) {}
-    attach(selector) {}
+    constructor(name: string, type: string (app|applet|demon), interval: setInterval) {}
+    attach(selector: string) {}
     kill() {}
-    log(message, type, object) {}
+    log(message:string, type: string (info|warn|error|success), object: any) {}
 }
 ```
